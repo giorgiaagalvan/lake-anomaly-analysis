@@ -4,6 +4,7 @@ R Markdown notebook developed for the **Geoinformatics Project** (Politecnico di
 *Implementation of Algorithms for the Analysis of Spatial and Temporal variability of Chlorophyll-a and Total Suspended Matter derived from Remotely Sensed Data over lakes*.
 
 **Author:** Giorgia Galvan
+
 **Supervisors:** Prof. Giovanna Venuti (Politecnico di Milano), Dr. Daniela Stroppiana (CNR-IREA)
 
 The notebook detects anomalous values and structural changes in two satellite-derived water-quality parameters, **Chlorophyll-a (CHL-A)** and **Total Suspended Matter (TSM)**, using the weekly per-pixel products of the ESA Climate Change Initiative [Lakes_cci](https://climate.esa.int/en/projects/lakes/) project. It was developed and tested on **Lake Skadar/Scutari** (Montenegro–Albania, 2002–2023) and is written to be reused on other lakes by changing only the parameters in the YAML header.
